@@ -46,8 +46,12 @@ current with every UROP on MIT ELx, ranked for the student (alanasng@mit.edu).
    naming the sponsor/why). Remove rows for postings that disappeared.
 8. `cd /Users/alanasung/Code/urop-agent && python3 build.py` — rebuilds data.json, urop_shortlist.html, seen.json and
    marks new postings with a "New" chip. It prints the counts and top 15.
-9. Republish with the Artifact tool: `file_path` = /Users/alanasung/Code/urop-agent/urop_shortlist.html,
-   `url` = https://claude.ai/artifact/XgZ94CmfHqdzckyWTtrUPu (read it first if the tool requires).
+9. Republish the page (only if build.py reported changes). The artifact is
+   https://claude.ai/artifact/XgZ94CmfHqdzckyWTtrUPu (slug XgZ94CmfHqdzckyWTtrUPu). Use whichever tool exists:
+   - `Artifact` tool: `file_path` = /Users/alanasung/Code/urop-agent/urop_shortlist.html, `url` = the link above.
+   - `claude-artifacts` server: `get_artifact` for the live version, then `publish_files` with that slug,
+     `base_version`, and files `[{as: "index.html", path: "/Users/alanasung/Code/urop-agent/urop_shortlist.html"}]`.
+   The task runs hourly, so when there are no new or removed postings, skip the rebuild, publish and commit.
 10. Close the Chrome tab you opened. Report: number of new postings, any new ones scoring ≥ 34 (title, score, why, link),
     and upcoming UROP office deadlines (IAP sponsored/credit 12/08/2026; Spring direct funding 02/02/2027; Spring sponsored/credit 03/16/2027;
     Summer direct funding 04/06/2027). When these pass, update `DATES` in template.html from
