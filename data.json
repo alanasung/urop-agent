@@ -1,5 +1,5 @@
 {
- "scraped": "2026-12-08",
+ "scraped": "2026-12-10",
  "postings": [
   {
    "id": "0fc79ca8-8083-412c-9af8-728f4379dbc3",
@@ -158,7 +158,7 @@
    "fit": 2,
    "score": 53,
    "note": "US Navy shipboard power electronics; Sea Grant design team; US work authorization required",
-   "new": true,
+   "new": false,
    "rank": 8
   },
   {
@@ -178,7 +178,7 @@
    "fit": 2,
    "score": 53,
    "note": "Lab behind NASA Perseverance's MOXIE; Venus balloon instrument control (Westford)",
-   "new": true,
+   "new": false,
    "rank": 9
   },
   {
@@ -258,7 +258,7 @@
    "fit": 5,
    "score": 50,
    "note": "Matusik (CSAIL); fine-tune LLMs with SFT/RL; Claude Max provided",
-   "new": true,
+   "new": false,
    "rank": 13
   },
   {
@@ -278,7 +278,7 @@
    "fit": 5,
    "score": 50,
    "note": "Raskar group; how LLM agents price, trade and verify knowledge",
-   "new": true,
+   "new": false,
    "rank": 14
   },
   {
@@ -438,7 +438,7 @@
    "fit": 4,
    "score": 46,
    "note": "LIDS; train and evaluate multimodal health foundation models",
-   "new": true,
+   "new": false,
    "rank": 22
   },
   {
@@ -458,7 +458,7 @@
    "fit": 4,
    "score": 46,
    "note": "Tangible Media; real-time generative music models plus sensors and hardware",
-   "new": true,
+   "new": false,
    "rank": 23
   },
   {
@@ -478,7 +478,7 @@
    "fit": 4,
    "score": 46,
    "note": "Edelman group; Lean proofs to improve AI parallel code generation; Lean experience required",
-   "new": true,
+   "new": false,
    "rank": 24
   },
   {
@@ -498,7 +498,7 @@
    "fit": 4,
    "score": 46,
    "note": "Jensen group; ML on data from major pharma collaborators; fully computational",
-   "new": true,
+   "new": false,
    "rank": 25
   },
   {
@@ -518,7 +518,7 @@
    "fit": 4,
    "score": 46,
    "note": "Jensen group; compare LLM agents on literature extraction and benchmark planning tools",
-   "new": true,
+   "new": false,
    "rank": 26
   },
   {
@@ -538,7 +538,7 @@
    "fit": 4,
    "score": 46,
    "note": "Urban Risk Lab; grew out of a FEMA-commissioned study; AI planning co-pilot and evaluation",
-   "new": true,
+   "new": false,
    "rank": 27
   },
   {
@@ -738,7 +738,7 @@
    "fit": 3,
    "score": 42,
    "note": "MIT FutureTech; AI capabilities and economics; priority review closed Nov 30",
-   "new": true,
+   "new": false,
    "rank": 37
   },
   {
@@ -758,7 +758,7 @@
    "fit": 2,
    "score": 40,
    "note": "Tangible Media; HCI and iOS prototyping; REMOTE possible",
-   "new": true,
+   "new": false,
    "rank": 38
   },
   {
@@ -1018,7 +1018,7 @@
    "fit": 2,
    "score": 38,
    "note": "Mass General collaboration; optomechanical device design",
-   "new": true,
+   "new": false,
    "rank": 51
   },
   {
@@ -1038,7 +1038,7 @@
    "fit": 2,
    "score": 38,
    "note": "Mass General collaboration; optics bench plus signal processing",
-   "new": true,
+   "new": false,
    "rank": 52
   },
   {
@@ -1058,7 +1058,7 @@
    "fit": 2,
    "score": 38,
    "note": "Mass General team; device enclosure and optomechanics",
-   "new": true,
+   "new": false,
    "rank": 53
   },
   {
@@ -1078,7 +1078,7 @@
    "fit": 2,
    "score": 38,
    "note": "A 48-hour hackathon, not a UROP",
-   "new": true,
+   "new": false,
    "rank": 54
   },
   {
@@ -1098,7 +1098,7 @@
    "fit": 2,
    "score": 38,
    "note": "Herr Biomechatronics; LabVIEW and motor hardware",
-   "new": true,
+   "new": false,
    "rank": 55
   },
   {
@@ -1278,7 +1278,7 @@
    "fit": 0,
    "score": 30,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 64
   },
   {
@@ -1298,7 +1298,7 @@
    "fit": 3,
    "score": 29,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 65
   },
   {
@@ -1318,7 +1318,7 @@
    "fit": 3,
    "score": 29,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 66
   },
   {
@@ -1338,7 +1338,7 @@
    "fit": 3,
    "score": 29,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 67
   },
   {
@@ -1358,7 +1358,7 @@
    "fit": 3,
    "score": 29,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 68
   },
   {
@@ -1538,7 +1538,7 @@
    "fit": 3,
    "score": 27,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 77
   },
   {
@@ -1558,7 +1558,7 @@
    "fit": 3,
    "score": 27,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 78
   },
   {
@@ -1718,7 +1718,7 @@
    "fit": 2,
    "score": 23,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 86
   },
   {
@@ -1738,7 +1738,7 @@
    "fit": 2,
    "score": 23,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 87
   },
   {
@@ -1758,7 +1758,7 @@
    "fit": 2,
    "score": 23,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 88
   },
   {
@@ -1798,7 +1798,7 @@
    "fit": 1,
    "score": 21,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 90
   },
   {
@@ -1818,7 +1818,7 @@
    "fit": 1,
    "score": 21,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 91
   },
   {
@@ -2018,7 +2018,7 @@
    "fit": 1,
    "score": 19,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 101
   },
   {
@@ -2038,7 +2038,7 @@
    "fit": 1,
    "score": 19,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 102
   },
   {
@@ -2058,7 +2058,7 @@
    "fit": 1,
    "score": 19,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 103
   },
   {
@@ -2098,7 +2098,7 @@
    "fit": 0,
    "score": 17,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 105
   },
   {
@@ -2438,28 +2438,8 @@
    "fit": 0,
    "score": 15,
    "note": "",
-   "new": true,
+   "new": false,
    "rank": 122
-  },
-  {
-   "id": "2bd74dd9-108b-4918-95c1-ec999aea24e0",
-   "url": "https://elx.mit.edu/experience/2bd74dd9-108b-4918-95c1-ec999aea24e0",
-   "title": "Protein sensor for brain neurotransmitter imaging using MRI",
-   "dept": "Biological Eng",
-   "pi": "Alan Jasanoff",
-   "pay": "Credit",
-   "hrs": "11-15",
-   "remote": false,
-   "iap": true,
-   "terms": "IAP",
-   "deadline": "",
-   "closed": false,
-   "prestige": 1,
-   "fit": 0,
-   "score": 15,
-   "note": "",
-   "new": true,
-   "rank": 123
   },
   {
    "id": "7e5a554b-f262-439e-8251-3e232bfc89d1",
@@ -2478,8 +2458,8 @@
    "fit": 2,
    "score": 8,
    "note": "",
-   "new": true,
-   "rank": 124
+   "new": false,
+   "rank": 123
   },
   {
    "id": "2ff6602d-49b4-4c78-8852-65902929cd9a",
@@ -2499,7 +2479,7 @@
    "score": 61,
    "note": "Same group as 'AI for global security' \u2014 US Gov / industry partners; CV, RL, anomaly detection",
    "new": false,
-   "rank": 125
+   "rank": 124
   },
   {
    "id": "58f9b0c3-3eb1-4c39-afb3-479213a45c14",
@@ -2519,7 +2499,7 @@
    "score": 61,
    "note": "US Government research sponsors, STTR Phase II projects (AI, image analysis, autopilot)",
    "new": false,
-   "rank": 126
+   "rank": 125
   },
   {
    "id": "3b490dc4-51ff-4cd6-bafd-ee2d92ca3941",
@@ -2539,7 +2519,7 @@
    "score": 50,
    "note": "Personal Robots Group; LLM persona evals on frontier models, possible fine-tuning",
    "new": false,
-   "rank": 127
+   "rank": 126
   },
   {
    "id": "bd02cf6b-7fdd-4de6-aedb-2e9a865937e8",
@@ -2559,7 +2539,7 @@
    "score": 46,
    "note": "LLM agents + computer-use for end-user programming; co-author papers",
    "new": false,
-   "rank": 128
+   "rank": 127
   },
   {
    "id": "40e83d52-dd14-4d66-82dd-dcf8506e7194",
@@ -2579,7 +2559,7 @@
    "score": 46,
    "note": "ColabFold PI; beyond-AlphaFold PPI models",
    "new": false,
-   "rank": 129
+   "rank": 128
   },
   {
    "id": "70066049-1552-4740-98a8-0701086e7ea2",
@@ -2599,7 +2579,7 @@
    "score": 46,
    "note": "Conversational AI agents that pick and render visualizations in AR",
    "new": false,
-   "rank": 130
+   "rank": 129
   },
   {
    "id": "025e66c4-f331-494d-b05e-81e82b7f154f",
@@ -2619,7 +2599,7 @@
    "score": 38,
    "note": "Monte Carlo sim of nuclear conflict; PI is a former senior DoD official",
    "new": false,
-   "rank": 131
+   "rank": 130
   },
   {
    "id": "8f2e3a01-479c-4871-8133-efaa476c8f7b",
@@ -2639,7 +2619,7 @@
    "score": 38,
    "note": "Logic/theory with a diagonalization simulator",
    "new": false,
-   "rank": 132
+   "rank": 131
   },
   {
    "id": "f7dc438c-98e7-4f45-a83a-d83fbc7790b9",
@@ -2659,7 +2639,7 @@
    "score": 38,
    "note": "Sensor hardware",
    "new": false,
-   "rank": 133
+   "rank": 132
   },
   {
    "id": "442ff8ac-5756-435b-9b9a-b6c7aeec7868",
@@ -2679,7 +2659,7 @@
    "score": 38,
    "note": "Robotic lunar mission concept; magnetometry hardware",
    "new": false,
-   "rank": 134
+   "rank": 133
   },
   {
    "id": "1b6ccafc-4057-4bba-92a9-b10855b933c3",
@@ -2699,7 +2679,7 @@
    "score": 38,
    "note": "",
    "new": false,
-   "rank": 135
+   "rank": 134
   },
   {
    "id": "150fc3be-0029-4fe2-bee0-f93bb3c064dd",
@@ -2719,47 +2699,7 @@
    "score": 34,
    "note": "",
    "new": false,
-   "rank": 136
-  },
-  {
-   "id": "9f19e94c-6d17-4911-be41-3efde1489e1f",
-   "url": "https://elx.mit.edu/experience/9f19e94c-6d17-4911-be41-3efde1489e1f",
-   "title": "Project Lead; Machine Learning & Infrastructure",
-   "dept": "Literature",
-   "pi": "Sandy Alexandre",
-   "pay": "$50/h (100h)",
-   "hrs": "11-15",
-   "remote": true,
-   "iap": false,
-   "terms": "Fall",
-   "deadline": "",
-   "closed": false,
-   "prestige": 1,
-   "fit": 4,
-   "score": 33,
-   "note": "Own an ML pipeline + LLM serving; REMOTE; $50/h",
-   "new": false,
-   "rank": 137
-  },
-  {
-   "id": "f2cfd059-6c0d-477b-a7b5-be54fe6eaae7",
-   "url": "https://elx.mit.edu/experience/f2cfd059-6c0d-477b-a7b5-be54fe6eaae7",
-   "title": "Agentic AI and Museum Data Systems",
-   "dept": "IDSS",
-   "pi": "Fotini Christia",
-   "pay": "$16.25/h",
-   "hrs": "6-10",
-   "remote": false,
-   "iap": false,
-   "terms": "Fall",
-   "deadline": "",
-   "closed": false,
-   "prestige": 1,
-   "fit": 4,
-   "score": 31,
-   "note": "Build/evaluate AI agents",
-   "new": false,
-   "rank": 138
+   "rank": 135
   },
   {
    "id": "1f6a5fd6-d3cb-4eff-8cf7-acd46f619077",
@@ -2779,7 +2719,27 @@
    "score": 31,
    "note": "Deep learning + NLP + AI assurance",
    "new": false,
-   "rank": 139
+   "rank": 136
+  },
+  {
+   "id": "4f8bf29d-39f2-4003-8149-219abd29aa2b",
+   "url": "https://elx.mit.edu/experience/4f8bf29d-39f2-4003-8149-219abd29aa2b",
+   "title": "Teaching Robots to Smell and Taste: A Multimodal Cooking Dataset",
+   "dept": "EECS",
+   "pi": "Jas Brooks",
+   "pay": "Credit",
+   "hrs": "6-10",
+   "remote": false,
+   "iap": false,
+   "terms": "Spring",
+   "deadline": "01/22/2027",
+   "closed": false,
+   "prestige": 1,
+   "fit": 4,
+   "score": 31,
+   "note": "Joint with KTH Stockholm; sensor station + multimodal ML dataset (page lists deadline 01/22/2026, read as 2027)",
+   "new": true,
+   "rank": 137
   },
   {
    "id": "cfabe415-b0f6-4fa4-bd27-77d861f9056d",
@@ -2799,7 +2759,7 @@
    "score": 27,
    "note": "",
    "new": false,
-   "rank": 140
+   "rank": 138
   },
   {
    "id": "b6154cff-5ae0-4e83-86be-ebd5ecb056bc",
@@ -2819,7 +2779,7 @@
    "score": 27,
    "note": "",
    "new": false,
-   "rank": 141
+   "rank": 139
   },
   {
    "id": "25b10e9a-2f9d-423f-b008-bd0f9edf3bd4",
@@ -2839,27 +2799,7 @@
    "score": 27,
    "note": "AI labor economics using agentic AI tools; $25/h",
    "new": false,
-   "rank": 142
-  },
-  {
-   "id": "d22f1de6-8159-4138-9fe8-5cf8f147c0ff",
-   "url": "https://elx.mit.edu/experience/d22f1de6-8159-4138-9fe8-5cf8f147c0ff",
-   "title": "Frontend / User Interface Developer",
-   "dept": "Literature",
-   "pi": "Sandy Alexandre",
-   "pay": "$45/h (100h)",
-   "hrs": "11-15",
-   "remote": true,
-   "iap": false,
-   "terms": "Fall",
-   "deadline": "",
-   "closed": false,
-   "prestige": 1,
-   "fit": 2,
-   "score": 25,
-   "note": "",
-   "new": false,
-   "rank": 143
+   "rank": 140
   },
   {
    "id": "11ce2d2f-346c-41bb-98c2-4c2712d45a66",
@@ -2879,7 +2819,7 @@
    "score": 23,
    "note": "",
    "new": false,
-   "rank": 144
+   "rank": 141
   },
   {
    "id": "36b84848-6ed7-47ed-8844-aac5500aa9b5",
@@ -2899,7 +2839,7 @@
    "score": 23,
    "note": "",
    "new": false,
-   "rank": 145
+   "rank": 142
   },
   {
    "id": "5cfb9483-a71b-4e32-8768-6b14926e5840",
@@ -2919,7 +2859,7 @@
    "score": 23,
    "note": "",
    "new": false,
-   "rank": 146
+   "rank": 143
   },
   {
    "id": "25683c1d-dc59-4fc2-903a-6cf506ed6f6f",
@@ -2939,7 +2879,7 @@
    "score": 23,
    "note": "",
    "new": false,
-   "rank": 147
+   "rank": 144
   },
   {
    "id": "d36f48ed-f7ad-4c50-a69f-fddd9fed6829",
@@ -2959,7 +2899,7 @@
    "score": 23,
    "note": "For a network of utility companies",
    "new": false,
-   "rank": 148
+   "rank": 145
   },
   {
    "id": "f5fecd9b-aa59-4192-a844-4fa89fdb8c16",
@@ -2979,7 +2919,7 @@
    "score": 23,
    "note": "",
    "new": false,
-   "rank": 149
+   "rank": 146
   },
   {
    "id": "8ee35d6b-2feb-46b6-a666-ccad2bdf1b42",
@@ -2999,7 +2939,7 @@
    "score": 23,
    "note": "Summer only",
    "new": false,
-   "rank": 150
+   "rank": 147
   },
   {
    "id": "94307465-a9e6-4f83-a152-4b4dbb9e3fa1",
@@ -3019,7 +2959,7 @@
    "score": 23,
    "note": "",
    "new": false,
-   "rank": 151
+   "rank": 148
   },
   {
    "id": "af5e6862-51ef-4e77-bd1f-136907c5c15a",
@@ -3038,28 +2978,28 @@
    "fit": 2,
    "score": 23,
    "note": "",
-   "new": true,
-   "rank": 152
+   "new": false,
+   "rank": 149
   },
   {
-   "id": "e01cea2b-2125-4eb2-acec-1cc98fd5ffec",
-   "url": "https://elx.mit.edu/experience/e01cea2b-2125-4eb2-acec-1cc98fd5ffec",
-   "title": "Experiment developer for Coastal Climate Change Toolkit",
-   "dept": "Edgerton",
-   "pi": "Diane Brancazio",
-   "pay": "$16.25/h+credit",
+   "id": "68de936c-293a-4a1c-bd6a-3107c4b1c5a8",
+   "url": "https://elx.mit.edu/experience/68de936c-293a-4a1c-bd6a-3107c4b1c5a8",
+   "title": "Help Run a Field Experiment on How People Use AI Assistants",
+   "dept": "Sloan",
+   "pi": "Ruru Hoong",
+   "pay": "Credit",
    "hrs": "6-10",
-   "remote": true,
+   "remote": false,
    "iap": false,
-   "terms": "Fall",
+   "terms": "Spring",
    "deadline": "",
    "closed": false,
    "prestige": 1,
-   "fit": 1,
-   "score": 21,
+   "fit": 2,
+   "score": 23,
    "note": "",
-   "new": false,
-   "rank": 153
+   "new": true,
+   "rank": 150
   },
   {
    "id": "86dba8df-0d8a-44bf-9bca-d68ed2fd4955",
@@ -3079,7 +3019,7 @@
    "score": 21,
    "note": "",
    "new": false,
-   "rank": 154
+   "rank": 151
   },
   {
    "id": "4c8474b1-ff38-499d-b493-606903286d80",
@@ -3099,27 +3039,7 @@
    "score": 19,
    "note": "",
    "new": false,
-   "rank": 155
-  },
-  {
-   "id": "ee9a4154-2547-4384-a640-c6f3a56b67be",
-   "url": "https://elx.mit.edu/experience/ee9a4154-2547-4384-a640-c6f3a56b67be",
-   "title": "Healthy Urban Mobilities",
-   "dept": "DUSP",
-   "pi": "Chris Zegras",
-   "pay": "$17/h+credit",
-   "hrs": "6-10",
-   "remote": false,
-   "iap": false,
-   "terms": "Spring/Fall",
-   "deadline": "",
-   "closed": false,
-   "prestige": 1,
-   "fit": 1,
-   "score": 19,
-   "note": "",
-   "new": false,
-   "rank": 156
+   "rank": 152
   },
   {
    "id": "c5eeacbf-2057-4067-8655-dd37a60c96a9",
@@ -3139,7 +3059,7 @@
    "score": 19,
    "note": "",
    "new": false,
-   "rank": 157
+   "rank": 153
   },
   {
    "id": "57d4d1e3-a6ff-4275-ba62-7dee8c13cae3",
@@ -3159,7 +3079,7 @@
    "score": 19,
    "note": "",
    "new": false,
-   "rank": 158
+   "rank": 154
   },
   {
    "id": "ede73569-76d7-4e00-aace-1a43e60525b2",
@@ -3179,7 +3099,7 @@
    "score": 19,
    "note": "",
    "new": false,
-   "rank": 159
+   "rank": 155
   },
   {
    "id": "6f6ecd34-da05-4722-81c5-b61c30bfcc7f",
@@ -3198,8 +3118,8 @@
    "fit": 1,
    "score": 19,
    "note": "",
-   "new": true,
-   "rank": 160
+   "new": false,
+   "rank": 156
   },
   {
    "id": "90d71268-8301-4c3f-bd5a-dccb9fe64325",
@@ -3218,8 +3138,8 @@
    "fit": 1,
    "score": 19,
    "note": "",
-   "new": true,
-   "rank": 161
+   "new": false,
+   "rank": 157
   },
   {
    "id": "a096cdcb-28da-46e8-abcf-c92ceeda328c",
@@ -3238,8 +3158,28 @@
    "fit": 1,
    "score": 19,
    "note": "",
+   "new": false,
+   "rank": 158
+  },
+  {
+   "id": "6d447fb2-96c2-4436-b84b-7341f5a43e72",
+   "url": "https://elx.mit.edu/experience/6d447fb2-96c2-4436-b84b-7341f5a43e72",
+   "title": "Structural Wood Reuse: Non-Destructive Testing of Reclaimed Lumber",
+   "dept": "CEE",
+   "pi": "Caitlin Mueller",
+   "pay": "Std hourly+credit",
+   "hrs": "0-5",
+   "remote": false,
+   "iap": false,
+   "terms": "Spring",
+   "deadline": "01/14/2027",
+   "closed": false,
+   "prestige": 1,
+   "fit": 1,
+   "score": 19,
+   "note": "",
    "new": true,
-   "rank": 162
+   "rank": 159
   },
   {
    "id": "68eb99a5-3d09-4978-918f-2c2023db770b",
@@ -3259,7 +3199,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 163
+   "rank": 160
   },
   {
    "id": "b738b67a-b755-4fde-adac-92103f178c72",
@@ -3279,7 +3219,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 164
+   "rank": 161
   },
   {
    "id": "656116db-436e-4a8e-aacf-19fb4da7d747",
@@ -3299,7 +3239,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 165
+   "rank": 162
   },
   {
    "id": "c5b1d9ad-8804-42e3-89f8-5a420f43b248",
@@ -3319,7 +3259,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 166
+   "rank": 163
   },
   {
    "id": "e2bc6230-5d65-42de-aae7-26a589875fae",
@@ -3339,7 +3279,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 167
+   "rank": 164
   },
   {
    "id": "3c3e9271-6a7d-4d70-9c9a-b7f118dc1ed5",
@@ -3359,7 +3299,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 168
+   "rank": 165
   },
   {
    "id": "c1891917-44a9-408f-98ba-dc0c2e44cf36",
@@ -3379,7 +3319,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 169
+   "rank": 166
   },
   {
    "id": "d961525a-5ba1-4276-be1a-d8d7c553d1ff",
@@ -3399,7 +3339,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 170
+   "rank": 167
   },
   {
    "id": "3f8ac431-3ec9-40fe-a78f-94f6daac5f18",
@@ -3419,7 +3359,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 171
+   "rank": 168
   },
   {
    "id": "dd189955-4f21-4a02-b332-d87bfe3398f2",
@@ -3438,8 +3378,8 @@
    "fit": 0,
    "score": 15,
    "note": "",
-   "new": true,
-   "rank": 172
+   "new": false,
+   "rank": 169
   },
   {
    "id": "ebd80096-b904-43f8-bec5-0243c2a5a605",
@@ -3458,8 +3398,8 @@
    "fit": 0,
    "score": 15,
    "note": "",
-   "new": true,
-   "rank": 173
+   "new": false,
+   "rank": 170
   },
   {
    "id": "7387b81c-e606-4003-9990-f97b579d890f",
@@ -3479,7 +3419,7 @@
    "score": 42,
    "note": "ML for chemistry",
    "new": false,
-   "rank": 174
+   "rank": 171
   },
   {
    "id": "f3f2f0ce-f9a9-4fd8-a90d-050626918ded",
@@ -3498,8 +3438,8 @@
    "fit": 3,
    "score": 42,
    "note": "Asada lab; robot control and vision sensing",
-   "new": true,
-   "rank": 175
+   "new": false,
+   "rank": 172
   },
   {
    "id": "a002b6ce-0be2-413e-8003-5ddcf8ab9c26",
@@ -3519,7 +3459,7 @@
    "score": 38,
    "note": "MGH lab; has an AI/ML side as well as wet lab",
    "new": false,
-   "rank": 176
+   "rank": 173
   },
   {
    "id": "278f5c26-368c-45e1-bd92-aee2d5fd9ce1",
@@ -3538,8 +3478,8 @@
    "fit": 2,
    "score": 38,
    "note": "Asada lab; soft-robot hardware",
-   "new": true,
-   "rank": 177
+   "new": false,
+   "rank": 174
   },
   {
    "id": "e8c72583-51eb-46c4-867c-9418ddbf40a8",
@@ -3559,7 +3499,7 @@
    "score": 31,
    "note": "",
    "new": false,
-   "rank": 178
+   "rank": 175
   },
   {
    "id": "2bce4172-04f4-4222-81e8-38ad99c97e8a",
@@ -3579,7 +3519,7 @@
    "score": 23,
    "note": "",
    "new": false,
-   "rank": 179
+   "rank": 176
   },
   {
    "id": "23529a59-b662-4751-933d-d81411835e9b",
@@ -3599,7 +3539,7 @@
    "score": 17,
    "note": "",
    "new": false,
-   "rank": 180
+   "rank": 177
   },
   {
    "id": "6fdb696d-81b5-405e-9165-27aec46cd44a",
@@ -3619,7 +3559,7 @@
    "score": 19,
    "note": "",
    "new": false,
-   "rank": 181
+   "rank": 178
   }
  ]
 }
