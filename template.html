@@ -144,11 +144,11 @@ footer code{font-family:var(--mono);font-size:12px}
 
   // Key UROP office dates, from urop.mit.edu
   const DATES = [
-    // Source: urop.mit.edu/deadlines/audience/students (checked 2026-11-11)
-    {k:'Sponsored / faculty-funded & credit · IAP', d:'2026-12-08', s:'Formal UROP application, separate from ELx'},
+    // Source: urop.mit.edu/deadlines/audience/students (checked 2026-12-11)
     {k:'UROP direct funding · Spring', d:'2027-02-02', s:'Paid via UROP office funds'},
     {k:'Sponsored / faculty-funded & credit · Spring', d:'2027-03-16', s:'Formal UROP application, separate from ELx'},
     {k:'UROP direct funding · Summer', d:'2027-04-06', s:'Paid via UROP office funds'},
+    {k:'Sponsored / faculty-funded & credit · Summer', d:'2027-06-15', s:'Formal UROP application, separate from ELx'},
   ];
   $('dates').innerHTML = DATES.map(x => {
     const dt = new Date(x.d+'T12:00:00'); const days = Math.round((dt - today)/864e5);

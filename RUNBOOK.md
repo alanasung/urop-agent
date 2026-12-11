@@ -53,7 +53,7 @@ current with every UROP on MIT ELx, ranked for the student (alanasng@mit.edu).
      `base_version`, and files `[{as: "index.html", path: "/Users/alanasung/Code/urop-agent/urop_shortlist.html"}]`.
    The task runs hourly, so when there are no new or removed postings, skip the rebuild, publish and commit.
 10. Close the Chrome tab you opened. Report: number of new postings, any new ones scoring ≥ 34 (title, score, why, link),
-    and upcoming UROP office deadlines (IAP sponsored/credit 12/08/2026; Spring direct funding 02/02/2027; Spring sponsored/credit 03/16/2027;
-    Summer direct funding 04/06/2027). When these pass, update `DATES` in template.html from
+    and upcoming UROP office deadlines (Spring direct funding 02/02/2027; Spring sponsored/credit 03/16/2027;
+    Summer direct funding 04/06/2027; Summer sponsored/credit 06/15/2027). When these pass, update `DATES` in template.html from
     https://urop.mit.edu/deadlines/audience/students/.
     If nothing new, say so in one line.
