@@ -176,5 +176,7 @@ ROWS = [
 (259,"6d447fb2-96c2-4436-b84b-7341f5a43e72","Structural Wood Reuse: Non-Destructive Testing of Reclaimed Lumber","CEE","Caitlin Mueller","Std hourly+credit","0-5","IP","Spring","01/14/2027",1,1,""),
 (260,"68de936c-293a-4a1c-bd6a-3107c4b1c5a8","Help Run a Field Experiment on How People Use AI Assistants","Sloan","Ruru Hoong","Credit","6-10","IP","Spring","",1,2,""),
 (261,"4f8bf29d-39f2-4003-8149-219abd29aa2b","Teaching Robots to Smell and Taste: A Multimodal Cooking Dataset","EECS","Jas Brooks","Credit","6-10","IP","Spring","01/22/2027",1,4,"Joint with KTH Stockholm; sensor station + multimodal ML dataset (page lists deadline 01/22/2026, read as 2027)"),
+(262,"7abf2d07-db76-4abd-8c68-3c1c0f59ad58","Integrating smart home systems in a living lab environment","SCM / AgeLab","Joseph Coughlin","Credit","6-10","IP","Fall","",1,2,""),
+(263,"f057a647-82c8-48eb-84ac-043719d023f8","Standards and Ethics in AI and Smart Home Systems","CTL / AgeLab","Joseph Coughlin","Credit","6-10","R","Spring/Summer/Fall","",1,3,""),
 
 ]
