@@ -23,7 +23,6 @@ ROWS = [
 (18,"66856392-4544-4af6-9204-70d5df12b98a","Multi-Scale Embeddings of Protein Structures via Geometric Deep Learning","CSAIL","Manolis Kellis","Paid (TBD)","16-20","IP","IAP/Spring/Summer/Fall","",2,4,"Protein LMs + geometric DL"),
 (21,"328fcf4d-7cf9-46f7-a8d6-75573eeff394","End-to-end pipeline for differential scRNA-seq analysis","CSAIL","Manolis Kellis","Paid (TBD)","11-15","IP","IAP/Spring/Summer/Fall","",2,2,""),
 (24,"7e9cc79d-e2f6-44b8-b3a0-b7726e50648d","Earth Mission Control: UX Research & Data Analysis","AeroAstro","Dava Newman","$16.25/h","6-10","IP","IAP/Spring/Fall","",2,2,"PI is former NASA Deputy Administrator; VR over satellite data"),
-(25,"c7685ca4-4a94-4004-b3c6-c722556e9b4c","Cross-Cultural Music Perception Studies","BCS","Josh McDermott","$16.25/h","var","IP","IAP/Spring/Summer/Fall","",1,0,""),
 (26,"0fc79ca8-8083-412c-9af8-728f4379dbc3","Rehosting of Embedded Systems for Security Analysis","LIDS / Lincoln Lab","Timothy Leek","$22.15/h+credit","11-15","R","IAP/Spring/Summer/Fall","",3,3,"MIT Lincoln Laboratory IGLOO project. Firmware emulation, fuzzing; REMOTE; highest base pay"),
 (30,"1563a276-401b-4627-9600-48636968c9cc","Global Health — Pulmonary Diagnostics in Africa","Edgerton","Richard Fletcher","Credit","6-10","R","IAP/Spring/Summer/Fall","",1,2,""),
 (33,"d90bf6b1-afd2-4894-8432-80f5b6c767ab","Knowledge Distillation via Constrained Variational Inference","IMES","Li-wei Lehman","Paid (TBD)","11-15","R","IAP/Spring/Summer/Fall","",1,4,"Distill deep nets into interpretable models; interpretability angle"),
