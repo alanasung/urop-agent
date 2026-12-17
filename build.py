@@ -30,13 +30,13 @@ for idx, uid, title, dept, pi, pay, hrs, loc, terms, deadline, p, f, note in ROW
     score = p * PRESTIGE_W + f * FIT_W + (REMOTE_BONUS if loc == "R" else 0)
     out.append(dict(
         id=uid, url=f"https://elx.mit.edu/experience/{uid}", title=title, dept=dept, pi=pi, pay=pay,
-        hrs=hrs, remote=loc == "R", iap="IAP" in terms, terms=terms, deadline=deadline, closed=closed,
+        hrs=hrs, remote=loc == "R", spring="Spring" in terms, terms=terms, deadline=deadline, closed=closed,
         prestige=p, fit=f, score=score, note=note,
         new=not is_first_scan and first_seen[uid] == today.isoformat(),
     ))
 
-# IAP-available postings first, then by score.
-out.sort(key=lambda r: (r["closed"], not r["iap"], -r["score"], -r["fit"]))
+# Spring-available postings first, then by score.
+out.sort(key=lambda r: (r["closed"], not r["spring"], -r["score"], -r["fit"]))
 for rank, r in enumerate(out, 1):
     r["rank"] = rank
 
@@ -47,4 +47,4 @@ html = (HERE / "template.html").read_text().replace("__DATA__", json.dumps(paylo
 (HERE / "seen.json").write_text(json.dumps(dict(sorted(first_seen.items())), indent=0))
 print(f"{len(out)} postings, {sum(r['closed'] for r in out)} closed, {sum(r['new'] for r in out)} new")
 for r in out[:15]:
-    print(f"{r['rank']:>3} {'IAP' if r['iap'] else '   '} {r['score']:>3} P{r['prestige']} F{r['fit']} {'R ' if r['remote'] else 'IP'} {r['title'][:70]}")
+    print(f"{r['rank']:>3} {'SPR' if r['spring'] else '   '} {r['score']:>3} P{r['prestige']} F{r['fit']} {'R ' if r['remote'] else 'IP'} {r['title'][:70]}")

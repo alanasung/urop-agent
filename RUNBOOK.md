@@ -4,7 +4,8 @@ Goal: keep `urop_shortlist.html` (published at https://claude.ai/artifact/XgZ94C
 current with every UROP on MIT ELx, ranked for the student (alanasng@mit.edu).
 
 ## Ranking rules (the student's preferences)
-- **IAP first.** Postings open over IAP sort ahead of everything else, and the page opens filtered to IAP.
+- **Spring first.** Postings open in Spring sort ahead of everything else, and the page opens filtered to Spring.
+  The student does not care about IAP (changed 2026-12-17).
 - **Prestige outweighs fit.** score = prestige×15 + fit×4 + 2 if remote (build.py applies this).
 - Top MIT labs (CSAIL, Media Lab, LIDS, Lincoln Lab, Koch, McGovern, Picower, Improbable AI) automatically get
   prestige ≥ 2 in build.py, so score sponsors and PIs on top of that.
