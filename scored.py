@@ -173,5 +173,9 @@ ROWS = [
 (261,"4f8bf29d-39f2-4003-8149-219abd29aa2b","Teaching Robots to Smell and Taste: A Multimodal Cooking Dataset","EECS","Jas Brooks","Credit","6-10","IP","Spring","01/22/2027",1,4,"Joint with KTH Stockholm; sensor station + multimodal ML dataset (page lists deadline 01/22/2026, read as 2027)"),
 (262,"7abf2d07-db76-4abd-8c68-3c1c0f59ad58","Integrating smart home systems in a living lab environment","SCM / AgeLab","Joseph Coughlin","Credit","6-10","IP","Fall","",1,2,""),
 (263,"f057a647-82c8-48eb-84ac-043719d023f8","Standards and Ethics in AI and Smart Home Systems","CTL / AgeLab","Joseph Coughlin","Credit","6-10","R","Spring/Summer/Fall","",1,3,""),
+(264,"cb9ed654-4162-44a7-9363-66c2db6500af","MITES Saturdays Academic Mentoring Seminar Instructor","Engineering Outreach (OEOP)","Reimi Hicks","$30/h","11-15","IP","Spring","",1,1,""),
+(265,"446e305d-c2cf-4e58-aba7-cba6d6fd5fda","MITES Saturdays Project Course Instructor","Engineering Outreach (OEOP)","Reimi Hicks","$30/h","11-15","IP","Spring","",1,1,""),
+(266,"62d241b4-43d0-45de-b422-0ad6b1bfbaf1","MITES Saturdays Teaching Assistant","Engineering Outreach (OEOP)","Reimi Hicks","$16/h","6-10","IP","Spring","",1,1,""),
+(267,"c29a9efe-9c52-4759-911b-ed2c11e4347f","Study how children read and understand language","BCS","Roger Levy","$16.25/h+credit","var","IP","Spring","",1,2,""),
 
 ]
