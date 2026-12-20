@@ -1,5 +1,5 @@
 {
- "scraped": "2026-12-19",
+ "scraped": "2026-12-20",
  "postings": [
   {
    "id": "2ff6602d-49b4-4c78-8852-65902929cd9a",
@@ -3002,26 +3002,6 @@
    "rank": 150
   },
   {
-   "id": "68eb99a5-3d09-4978-918f-2c2023db770b",
-   "url": "https://elx.mit.edu/experience/68eb99a5-3d09-4978-918f-2c2023db770b",
-   "title": "Engineering Nanoparticle Formulations for Intranasal Influenza Vaccines",
-   "dept": "Biological Eng",
-   "pi": "Mark Bathe",
-   "pay": "$20/h",
-   "hrs": "6-10",
-   "remote": false,
-   "spring": false,
-   "terms": "Fall",
-   "deadline": "",
-   "closed": false,
-   "prestige": 1,
-   "fit": 0,
-   "score": 15,
-   "note": "",
-   "new": false,
-   "rank": 151
-  },
-  {
    "id": "c5b1d9ad-8804-42e3-89f8-5a420f43b248",
    "url": "https://elx.mit.edu/experience/c5b1d9ad-8804-42e3-89f8-5a420f43b248",
    "title": "Screening Platform for Topical Drug Delivery",
@@ -3039,7 +3019,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 152
+   "rank": 151
   },
   {
    "id": "66122dec-b900-46a7-86da-e8f76e1c1313",
@@ -3059,7 +3039,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 153
+   "rank": 152
   },
   {
    "id": "86039792-0cea-4702-b0d5-48f90992950c",
@@ -3079,7 +3059,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 154
+   "rank": 153
   },
   {
    "id": "3c3e9271-6a7d-4d70-9c9a-b7f118dc1ed5",
@@ -3099,7 +3079,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 155
+   "rank": 154
   },
   {
    "id": "c1891917-44a9-408f-98ba-dc0c2e44cf36",
@@ -3119,7 +3099,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 156
+   "rank": 155
   },
   {
    "id": "d961525a-5ba1-4276-be1a-d8d7c553d1ff",
@@ -3139,7 +3119,7 @@
    "score": 15,
    "note": "",
    "new": false,
-   "rank": 157
+   "rank": 156
   },
   {
    "id": "7e5a554b-f262-439e-8251-3e232bfc89d1",
@@ -3159,7 +3139,7 @@
    "score": 8,
    "note": "",
    "new": false,
-   "rank": 158
+   "rank": 157
   },
   {
    "id": "7387b81c-e606-4003-9990-f97b579d890f",
@@ -3179,7 +3159,7 @@
    "score": 42,
    "note": "ML for chemistry",
    "new": false,
-   "rank": 159
+   "rank": 158
   },
   {
    "id": "a002b6ce-0be2-413e-8003-5ddcf8ab9c26",
@@ -3199,7 +3179,7 @@
    "score": 38,
    "note": "MGH lab; has an AI/ML side as well as wet lab",
    "new": false,
-   "rank": 160
+   "rank": 159
   },
   {
    "id": "e8c72583-51eb-46c4-867c-9418ddbf40a8",
@@ -3219,7 +3199,7 @@
    "score": 31,
    "note": "",
    "new": false,
-   "rank": 161
+   "rank": 160
   },
   {
    "id": "2bce4172-04f4-4222-81e8-38ad99c97e8a",
@@ -3239,7 +3219,7 @@
    "score": 23,
    "note": "",
    "new": false,
-   "rank": 162
+   "rank": 161
   },
   {
    "id": "23529a59-b662-4751-933d-d81411835e9b",
@@ -3259,7 +3239,7 @@
    "score": 17,
    "note": "",
    "new": false,
-   "rank": 163
+   "rank": 162
   },
   {
    "id": "f3f2f0ce-f9a9-4fd8-a90d-050626918ded",
@@ -3279,7 +3259,7 @@
    "score": 42,
    "note": "Asada lab; robot control and vision sensing",
    "new": false,
-   "rank": 164
+   "rank": 163
   },
   {
    "id": "278f5c26-368c-45e1-bd92-aee2d5fd9ce1",
@@ -3299,7 +3279,7 @@
    "score": 38,
    "note": "Asada lab; soft-robot hardware",
    "new": false,
-   "rank": 165
+   "rank": 164
   },
   {
    "id": "6fdb696d-81b5-405e-9165-27aec46cd44a",
@@ -3319,7 +3299,7 @@
    "score": 19,
    "note": "",
    "new": false,
-   "rank": 166
+   "rank": 165
   }
  ]
 }
