@@ -172,5 +172,6 @@ ROWS = [
 (265,"446e305d-c2cf-4e58-aba7-cba6d6fd5fda","MITES Saturdays Project Course Instructor","Engineering Outreach (OEOP)","Reimi Hicks","$30/h","11-15","IP","Spring","",1,1,""),
 (266,"62d241b4-43d0-45de-b422-0ad6b1bfbaf1","MITES Saturdays Teaching Assistant","Engineering Outreach (OEOP)","Reimi Hicks","$16/h","6-10","IP","Spring","",1,1,""),
 (267,"c29a9efe-9c52-4759-911b-ed2c11e4347f","Study how children read and understand language","BCS","Roger Levy","$16.25/h+credit","var","IP","Spring","",1,2,""),
+(268,"eb8bc8e6-8b6f-4ce1-a7f4-d22ae886785e","More food, greener landscape, more rainfall: fertilizing Africa","CEE","Cesar Terrer","$16.25/h","6-10","IP","Spring","01/22/2027",1,2,""),
 
 ]
