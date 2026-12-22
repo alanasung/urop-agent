@@ -8,7 +8,6 @@ Each row: (idx, uuid, title, dept, pi, pay, hrs, loc, terms, deadline, P, F, not
 """
 
 ROWS = [
-(0,"025e66c4-f331-494d-b05e-81e82b7f154f","Exploring Nuclear Deterrence through Monte Carlo","CIS","Vipin Narang","$17/h","6-10","IP","Fall","",2,2,"Monte Carlo sim of nuclear conflict; PI is a former senior DoD official"),
 (3,"4c8474b1-ff38-499d-b493-606903286d80","Experimental and Modeling Development of High-Efficiency Air Conditioning","MechE","Gang Chen","Credit","6-10","IP","Spring/Fall","",1,1,""),
 (5,"a587b946-a7ae-4896-ad5b-86e084068fd2","Actuator development for upper-extremity prosthesis grasp control","Media Lab","Hugh Herr","$16.25/h+credit","var","IP","IAP/Spring/Summer/Fall","",2,2,"Herr Biomechatronics; soft-robotic actuator hardware"),
 (10,"024d9bc2-4e22-4585-874f-579c86f8a18d","Machine Learning for Health Diagnostics","Edgerton","Richard Fletcher","$16.25/h+credit","6-10","R","IAP/Spring/Summer/Fall","",2,4,"With Mass General Psychiatry; tune custom transformers on wearable time-series"),
